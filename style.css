@@ -27,7 +27,7 @@ nav ul {
 }
 
 header nav a {
-  color: lightgray;
+  color: gray;
 }
 
 footer nav a,
@@ -62,5 +62,5 @@ article a {
 }
 
 footer p {
-  color: lightgray;
+  color: gray;
 }
